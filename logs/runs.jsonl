@@ -224,3 +224,4 @@
 {"t": "20261216T0555Z", "ok": ["splits p1 367320", "splits p2 286760", "splits p3 286725", "splits p4 286725", "injuries 8792441", "injuries_cdn 1987", "news 151550"], "err": []}
 {"t": "20261216T1711Z", "ok": ["splits p1 368847", "splits p2 286933", "splits p3 286898", "splits p4 286898", "injuries 8791900", "injuries_cdn 1987", "news 212504"], "err": []}
 {"t": "20261217T0001Z", "ok": ["splits p1 369043", "splits p2 288252", "splits p3 288217", "splits p4 288217", "injuries 8762428", "injuries_cdn 1987", "news 180632"], "err": []}
+{"t": "20261217T0548Z", "ok": ["splits p1 369166", "splits p2 288366", "splits p3 288331", "splits p4 288331", "injuries 8795091", "injuries_cdn 1987", "news 179076"], "err": []}
